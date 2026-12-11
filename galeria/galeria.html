@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de infraestructura | InfraManager</title>
+    <meta name="description" content="Galería educativa de ilustraciones de servidores, equipos informáticos y máquinas virtuales de InfraManager.">
+    <meta property="og:title" content="Galería de infraestructura | InfraManager">
+    <meta property="og:description" content="Ilustraciones educativas de recursos de infraestructura informática.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <link rel="stylesheet" href="../web/css/estilos.css">
+    <style>
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.5rem;
+        }
+
+        .galeria-grid figure {
+            overflow: hidden;
+            border: 1px solid var(--color-borde);
+            border-radius: 0.4rem;
+            background: #FFFFFF;
+        }
+
+        .galeria-grid picture,
+        .galeria-grid img {
+            display: block;
+            width: 100%;
+        }
+
+        .galeria-grid img {
+            height: auto;
+        }
+
+        .galeria-grid figcaption {
+            padding: 1rem;
+        }
+
+        .galeria-grid h3 {
+            margin: 0 0 0.5rem;
+            color: var(--color-principal);
+            font-size: 1.2rem;
+        }
+
+        .galeria-grid p {
+            margin: 0;
+        }
+
+        @media (max-width: 56rem) {
+            .galeria-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 40rem) {
+            .galeria-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Galería de infraestructura | InfraManager",
+      "description": "Galería educativa de ilustraciones de servidores, equipos informáticos y máquinas virtuales.",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "ImageObject",
+              "name": "Servidor en rack",
+              "description": "Ilustración educativa de tres unidades de servidor montadas en un armario rack.",
+              "contentUrl": "../web/img/galeria/servidores/servidor-rack-1920.webp"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "ImageObject",
+              "name": "Equipo informático de sobremesa",
+              "description": "Ilustración educativa de un ordenador de sobremesa con monitor, teclado y torre.",
+              "contentUrl": "../web/img/galeria/equipos/equipo-informatico-1920.webp"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "ImageObject",
+              "name": "Máquinas virtuales",
+              "description": "Ilustración educativa de un servidor anfitrión conectado a tres entornos virtuales diferenciados.",
+              "contentUrl": "../web/img/galeria/maquinas-virtuales/maquina-virtual-1920.webp"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+</head>
+<body>
+    <a href="#contenido-principal">Saltar al contenido</a>
+    <header>
+        <p><a href="../web/index.html">InfraManager</a></p>
+        <h1>Galería de infraestructura</h1>
+        <p>Ilustraciones educativas de recursos informáticos.</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="../web/index.html">Inicio</a></li>
+            <li><a href="../web/servidores.html">Servidores</a></li>
+            <li><a href="../web/formulario.html">Formulario</a></li>
+            <li><a href="galeria.html" aria-current="page">Galería</a></li>
+            <li><a href="../tablas/tabla.html">Tabla</a></li>
+            <li><span>Equipos — Próximamente</span></li>
+            <li><span>Máquinas virtuales — Próximamente</span></li>
+            <li><span>Servicios — Próximamente</span></li>
+            <li><span>Relaciones — Próximamente</span></li>
+        </ul>
+    </nav>
+
+    <main id="contenido-principal">
+        <p class="aviso-proyecto">
+            <strong>Datos de demostración:</strong> InfraManager es un proyecto educativo ficticio.
+            Sus datos son ejemplos y no representan una infraestructura real ni una configuración de producción.
+        </p>
+        <section>
+            <h2>Recursos de infraestructura</h2>
+            <p>Estas ilustraciones se han creado para explicar visualmente distintos recursos informáticos. Son dibujos vectoriales educativos, no fotografías de equipos reales.</p>
+            <div class="galeria-grid">
+                <figure>
+                    <picture>
+                        <source
+                            type="image/webp"
+                            srcset="../web/img/galeria/servidores/servidor-rack-480.webp 480w,
+                                    ../web/img/galeria/servidores/servidor-rack-768.webp 768w,
+                                    ../web/img/galeria/servidores/servidor-rack-1920.webp 1920w"
+                            sizes="(max-width: 40rem) 100vw, (max-width: 56rem) 50vw, 33vw">
+                        <img
+                            src="../web/img/galeria/servidores/servidor-rack.svg"
+                            alt="Tres unidades de servidor montadas dentro de un armario rack."
+                            width="320"
+                            height="220"
+                            loading="lazy"
+                            decoding="async">
+                    </picture>
+                    <figcaption>
+                        <h3>Servidor en rack</h3>
+                        <p>Representación de varios servidores instalados en una estructura rack.</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <picture>
+                        <source
+                            type="image/webp"
+                            srcset="../web/img/galeria/equipos/equipo-informatico-480.webp 480w,
+                                    ../web/img/galeria/equipos/equipo-informatico-768.webp 768w,
+                                    ../web/img/galeria/equipos/equipo-informatico-1920.webp 1920w"
+                            sizes="(max-width: 40rem) 100vw, (max-width: 56rem) 50vw, 33vw">
+                        <img
+                            src="../web/img/galeria/equipos/equipo-informatico.svg"
+                            alt="Ordenador de sobremesa formado por monitor, teclado y torre."
+                            width="320"
+                            height="220"
+                            loading="lazy"
+                            decoding="async">
+                    </picture>
+                    <figcaption>
+                        <h3>Equipo informático</h3>
+                        <p>Representación de un ordenador de sobremesa con sus componentes principales.</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <picture>
+                        <source
+                            type="image/webp"
+                            srcset="../web/img/galeria/maquinas-virtuales/maquina-virtual-480.webp 480w,
+                                    ../web/img/galeria/maquinas-virtuales/maquina-virtual-768.webp 768w,
+                                    ../web/img/galeria/maquinas-virtuales/maquina-virtual-1920.webp 1920w"
+                            sizes="(max-width: 40rem) 100vw, (max-width: 56rem) 50vw, 33vw">
+                        <img
+                            src="../web/img/galeria/maquinas-virtuales/maquina-virtual.svg"
+                            alt="Servidor anfitrión conectado a tres entornos de máquinas virtuales."
+                            width="320"
+                            height="220"
+                            loading="lazy"
+                            decoding="async">
+                    </picture>
+                    <figcaption>
+                        <h3>Máquina virtual</h3>
+                        <p>Representación de un servidor anfitrión que proporciona varios entornos virtuales.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>InfraManager</strong></p>
+        <p>Proyecto educativo ficticio desarrollado individualmente con fines formativos.</p>
+        <p><a href="../web/index.html">Volver al inicio</a></p>
+    </footer>
+</body>
+</html>

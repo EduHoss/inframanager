@@ -1,0 +1,20 @@
+# Borradores y herramientas de trabajo no publicados
+/drafts/
+
+# Capturas con posibles datos personales
+/evidencias/formulario_valido.png
+/evidencias/formulario_limpiar.png
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales del editor
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+.vscode/*.log
+.idea/workspace.xml

@@ -1,0 +1,382 @@
+:root {
+    color-scheme: light;
+    --color-fondo: #F8FAFC;
+    --color-texto: #0F172A;
+    --color-principal: #155E75;
+    --color-acento: #D97706;
+    --color-borde: #475569;
+    --fuente-principal: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --fuente-tecnica: ui-monospace, SFMono-Regular, Consolas, monospace;
+    --ancho-contenido: 72rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    margin: 0;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+a {
+    color: var(--color-principal);
+    text-decoration: underline;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.16em;
+}
+
+a:hover {
+    border-radius: 0.15rem;
+    background: var(--color-acento);
+    color: var(--color-texto);
+    text-decoration-thickness: 0.14em;
+}
+
+a:active {
+    background: var(--color-principal);
+    color: var(--color-fondo);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    border-radius: 0.15rem;
+    outline: 3px solid var(--color-acento);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 5px var(--color-fondo);
+}
+
+.saltar-contenido,
+body > a[href="#contenido-principal"] {
+    position: absolute;
+    z-index: 1;
+    top: 0.75rem;
+    left: 0.75rem;
+    padding: 0.65rem 0.9rem;
+    transform: translateY(-160%);
+    border: 2px solid var(--color-borde);
+    border-radius: 0.25rem;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+.saltar-contenido:focus,
+body > a[href="#contenido-principal"]:focus {
+    transform: translateY(0);
+}
+
+header {
+    padding: 1.5rem max(1rem, calc((100% - var(--ancho-contenido)) / 2));
+    background: var(--color-principal);
+    color: var(--color-fondo);
+}
+
+header p {
+    margin: 0.35rem 0;
+}
+
+header p:first-child {
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+header a {
+    color: var(--color-fondo);
+}
+
+header h1 {
+    margin: 0.5rem 0 0.25rem;
+    color: var(--color-fondo);
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+body > nav {
+    background: var(--color-principal);
+    border-top: 1px solid var(--color-fondo);
+}
+
+body > nav ul {
+    display: flex;
+    width: min(100% - 2rem, var(--ancho-contenido));
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    margin: 0 auto;
+    padding: 0.5rem 0;
+    list-style: none;
+}
+
+body > nav li {
+    display: flex;
+}
+
+body > nav a,
+body > nav li span {
+    display: block;
+    padding: 0.55rem 0.75rem;
+    border-radius: 0.2rem;
+    color: var(--color-fondo);
+}
+
+body > nav li span {
+    color: var(--color-fondo);
+}
+
+body > nav a:hover,
+body > nav a[aria-current="page"] {
+    background: var(--color-acento);
+    color: var(--color-texto);
+}
+
+body > nav a[aria-current="page"] {
+    font-weight: 700;
+    text-decoration-thickness: 0.14em;
+}
+
+body > nav a:active {
+    background: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+main {
+    width: min(100% - 2rem, var(--ancho-contenido));
+    flex: 1;
+    margin: 0 auto;
+    padding: 2rem 0 3rem;
+}
+
+.aviso-proyecto {
+    margin: 0 0 1.5rem;
+    padding: 0.75rem 1rem;
+    border-left: 0.25rem solid var(--color-acento);
+    border-radius: 0.2rem;
+    background: #E2E8F0;
+}
+
+main > nav[aria-label="Ruta de navegación"] {
+    margin-bottom: 1.5rem;
+}
+
+main > nav[aria-label="Ruta de navegación"] ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+main > nav[aria-label="Ruta de navegación"] li + li::before {
+    margin-right: 0.5rem;
+    color: var(--color-borde);
+    content: "/";
+}
+
+main > nav[aria-label="Ruta de navegación"] [aria-current="page"] {
+    color: var(--color-texto);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+section {
+    margin: 0 0 2rem;
+}
+
+h2 {
+    margin: 0 0 1rem;
+    color: var(--color-principal);
+    font-size: 1.5rem;
+    line-height: 1.3;
+}
+
+p {
+    max-width: 72ch;
+}
+
+table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--color-borde);
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+caption {
+    padding: 0.65rem;
+    color: var(--color-texto);
+    font-weight: 700;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 0.75rem;
+    border: 1px solid var(--color-borde);
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: var(--color-principal);
+    color: var(--color-fondo);
+}
+
+td {
+    overflow-wrap: anywhere;
+}
+
+td a {
+    font-weight: 600;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: minmax(10rem, 0.4fr) minmax(0, 1fr);
+    gap: 0.5rem 1rem;
+    max-width: 48rem;
+}
+
+dt {
+    font-weight: 700;
+}
+
+dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    margin-top: 0.5rem;
+    color: var(--color-texto);
+    font-size: 0.875rem;
+}
+
+footer {
+    padding: 1.5rem max(1rem, calc((100% - var(--ancho-contenido)) / 2));
+    background: var(--color-principal);
+    color: var(--color-fondo);
+}
+
+footer p {
+    margin: 0.4rem 0;
+}
+
+footer a {
+    color: var(--color-fondo);
+}
+
+footer a:hover {
+    color: var(--color-texto);
+}
+
+button,
+input[type="submit"],
+input[type="button"] {
+    padding: 0.65rem 1rem;
+    border: 2px solid var(--color-principal);
+    border-radius: 0.25rem;
+    background: var(--color-principal);
+    color: var(--color-fondo);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    border-color: var(--color-acento);
+    background: var(--color-acento);
+    color: var(--color-texto);
+}
+
+button:disabled,
+input[type="submit"]:disabled,
+input[type="button"]:disabled {
+    border-color: var(--color-borde);
+    background: var(--color-fondo);
+    color: var(--color-texto);
+    cursor: not-allowed;
+}
+
+@media (max-width: 40rem) {
+    header {
+        padding: 1.25rem 1rem;
+    }
+
+    header h1 {
+        font-size: 1.75rem;
+    }
+
+    body > nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+        padding: 0.5rem 1rem;
+    }
+
+    body > nav li,
+    body > nav a {
+        width: 100%;
+    }
+
+    main {
+        width: min(100% - 2rem, var(--ancho-contenido));
+        padding: 1.5rem 0 2rem;
+    }
+
+    main > nav[aria-label="Ruta de navegación"] ol {
+        gap: 0.35rem;
+    }
+
+    dl {
+        grid-template-columns: 1fr;
+        gap: 0.15rem;
+    }
+
+    dd {
+        margin-bottom: 0.65rem;
+    }
+
+    th,
+    td {
+        padding: 0.55rem;
+    }
+
+    footer {
+        padding: 1.25rem 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

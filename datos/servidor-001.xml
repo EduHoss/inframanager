@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<servidor id="SRV-001" estado="activo">
+    <nombre>servidor-web-01</nombre>
+    <ip>192.168.1.10</ip>
+    <sistema_operativo>Ubuntu Server</sistema_operativo>
+</servidor>

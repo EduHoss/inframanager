@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title description">
+    <title id="title">Máquinas virtuales en un servidor anfitrión</title>
+    <desc id="description">Ilustración de un servidor anfitrión conectado a tres entornos virtuales diferenciados.</desc>
+    <rect x="27" y="22" width="266" height="176" rx="18" fill="#F8FAFC"/>
+    <rect x="43" y="60" width="96" height="111" rx="10" fill="#E2E8F0" stroke="#155E75" stroke-width="4"/>
+    <rect x="57" y="75" width="68" height="27" rx="5" fill="#0F172A"/>
+    <rect x="57" y="109" width="68" height="27" rx="5" fill="#0F172A"/>
+    <rect x="57" y="143" width="68" height="14" rx="5" fill="#0F172A"/>
+    <g fill="#D97706">
+        <circle cx="67" cy="88.5" r="4"/>
+        <circle cx="67" cy="122.5" r="4"/>
+        <circle cx="67" cy="150" r="3"/>
+    </g>
+    <path d="M143 115h25M168 68v94M168 68h17M168 115h17M168 162h17" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#155E75" stroke-width="3">
+        <rect x="187" y="48" width="91" height="39" rx="8" fill="#DBEAFE"/>
+        <rect x="187" y="96" width="91" height="39" rx="8" fill="#E0F2FE"/>
+        <rect x="187" y="143" width="91" height="39" rx="8" fill="#FEF3C7"/>
+    </g>
+    <g fill="#155E75">
+        <path d="M199 58h18v18h-18zM199 106h18v18h-18zM199 153h18v18h-18z"/>
+    </g>
+    <g fill="none" stroke="#F8FAFC" stroke-width="2">
+        <path d="M203 63h10v8h-10zM203 111h10v8h-10zM203 158h10v8h-10z"/>
+    </g>
+    <g fill="#0F172A">
+        <circle cx="228" cy="67.5" r="3"/>
+        <circle cx="228" cy="115.5" r="3"/>
+        <circle cx="228" cy="162.5" r="3"/>
+        <circle cx="241" cy="67.5" r="3"/>
+        <circle cx="241" cy="115.5" r="3"/>
+        <circle cx="241" cy="162.5" r="3"/>
+    </g>
+</svg>

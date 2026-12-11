@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de validación | InfraManager</title>
+    <meta name="description" content="Demostración educativa de validación de formularios en el navegador para InfraManager.">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a href="#contenido-principal">Saltar al contenido</a>
+    <header>
+        <p><a href="index.html">InfraManager</a></p>
+        <h1>Formulario de validación</h1>
+        <p>Demostración educativa de validación en el navegador.</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servidores.html">Servidores</a></li>
+            <li><a href="formulario.html" aria-current="page">Formulario</a></li>
+            <li><a href="../galeria/galeria.html">Galería</a></li>
+            <li><a href="../tablas/tabla.html">Tabla</a></li>
+            <li><span>Equipos — Próximamente</span></li>
+            <li><span>Máquinas virtuales — Próximamente</span></li>
+            <li><span>Servicios — Próximamente</span></li>
+            <li><span>Relaciones — Próximamente</span></li>
+        </ul>
+    </nav>
+
+    <main id="contenido-principal">
+        <section aria-labelledby="titulo-formulario">
+            <h2 id="titulo-formulario">Datos de ejemplo</h2>
+            <p>
+                Este formulario solo demuestra restricciones HTML y validación en el navegador.
+                InfraManager no tiene backend ni sistema de cuentas; los datos no se guardan ni se envían.
+            </p>
+
+            <aside aria-labelledby="aviso-privacidad">
+                <h3 id="aviso-privacidad">Aviso importante</h3>
+                <p>
+                    No introduzcas datos personales reales ni contraseñas que utilices en otros servicios.
+                    Usa únicamente valores ficticios para esta práctica.
+                </p>
+            </aside>
+
+            <noscript>
+                <p>
+                    Para calcular el límite de edad y habilitar esta demostración es necesario JavaScript.
+                    Sin JavaScript, los campos permanecen deshabilitados y no se puede enviar ningún dato.
+                </p>
+            </noscript>
+
+            <form id="formulario-demostracion" autocomplete="off">
+                <fieldset id="campos-formulario" disabled>
+                    <legend>Información solicitada (todos los campos son obligatorios)</legend>
+
+                    <p>
+                        <label for="correo">Correo electrónico (obligatorio)</label><br>
+                        <input
+                            id="correo"
+                            type="email"
+                            autocomplete="off"
+                            required
+                            aria-describedby="ayuda-correo">
+                        <br>
+                        <small id="ayuda-correo">
+                            Escribe una dirección de correo válida, por ejemplo alumno@example.com.
+                        </small>
+                    </p>
+
+                    <p>
+                        <label for="telefono">Teléfono español (obligatorio)</label><br>
+                        <input
+                            id="telefono"
+                            type="tel"
+                            autocomplete="off"
+                            pattern="^\+34 [0-9]{3} [0-9]{3} [0-9]{3}$"
+                            title="Usa el formato +34 666 777 888"
+                            required
+                            aria-describedby="ayuda-telefono">
+                        <br>
+                        <small id="ayuda-telefono">
+                            Usa el formato +34 666 777 888: prefijo +34 y nueve cifras en grupos de tres.
+                        </small>
+                    </p>
+
+                    <p>
+                        <label for="fecha-nacimiento">Fecha de nacimiento (obligatoria)</label><br>
+                        <input
+                            id="fecha-nacimiento"
+                            type="date"
+                            autocomplete="off"
+                            required
+                            aria-describedby="ayuda-fecha">
+                        <br>
+                        <small id="ayuda-fecha">
+                            Debes tener al menos 18 años. El límite se calcula al abrir esta página.
+                        </small>
+                    </p>
+
+                    <p>
+                        <label for="contrasena">Contraseña de ejemplo (obligatoria)</label><br>
+                        <input
+                            id="contrasena"
+                            type="password"
+                            autocomplete="off"
+                            minlength="8"
+                            required
+                            aria-describedby="ayuda-contrasena">
+                        <br>
+                        <small id="ayuda-contrasena">
+                            Para la prueba, usa una cadena ficticia de al menos 8 caracteres; no uses una contraseña real.
+                        </small>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button id="comprobar-formulario" type="button" disabled>
+                        Comprobar datos de ejemplo
+                    </button>
+                    <button id="limpiar-formulario" type="reset" disabled>
+                        Limpiar
+                    </button>
+                </p>
+                <p id="resultado-validacion" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>InfraManager</strong></p>
+        <p>Proyecto educativo ficticio desarrollado individualmente con fines formativos.</p>
+        <p><a href="index.html">Volver al inicio</a></p>
+    </footer>
+
+    <script>
+        const formulario = document.getElementById("formulario-demostracion");
+        const campos = document.getElementById("campos-formulario");
+        const fechaNacimiento = document.getElementById("fecha-nacimiento");
+        const botonComprobar = document.getElementById("comprobar-formulario");
+        const botonLimpiar = document.getElementById("limpiar-formulario");
+        const resultado = document.getElementById("resultado-validacion");
+
+        function calcularLimiteEdad(fechaActual) {
+            const anioLimite = fechaActual.getFullYear() - 18;
+            const mes = fechaActual.getMonth();
+            const dia = fechaActual.getDate();
+
+            // Si el 29 de febrero no existe en el año límite, se considera el 1 de marzo.
+            const limiteEdad = new Date(anioLimite, mes, dia);
+            return [
+                limiteEdad.getFullYear(),
+                String(limiteEdad.getMonth() + 1).padStart(2, "0"),
+                String(limiteEdad.getDate()).padStart(2, "0")
+            ].join("-");
+        }
+
+        fechaNacimiento.max = calcularLimiteEdad(new Date());
+
+        formulario.addEventListener("submit", (evento) => {
+            evento.preventDefault();
+        });
+
+        formulario.addEventListener("reset", () => {
+            resultado.textContent = "";
+        });
+
+        botonComprobar.addEventListener("click", () => {
+            resultado.textContent = "";
+            if (formulario.reportValidity()) {
+                resultado.textContent =
+                    "La validación local se ha superado. No se han guardado ni enviado datos.";
+            }
+        });
+
+        campos.disabled = false;
+        botonComprobar.disabled = false;
+        botonLimpiar.disabled = false;
+    </script>
+</body>
+</html>

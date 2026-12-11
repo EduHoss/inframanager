@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servidores | InfraManager</title>
+    <meta name="description" content="Consulta el listado de servidores registrados en InfraManager y accede a la ficha del servidor disponible.">
+    <meta property="og:title" content="Servidores | InfraManager">
+    <meta property="og:description" content="Listado de servidores de InfraManager con acceso a la ficha del recurso.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a href="#contenido-principal">Saltar al contenido</a>
+    <header>
+        <p><a href="index.html">InfraManager</a></p>
+        <h1>Servidores</h1>
+        <p>Listado de recursos de servidor registrados en InfraManager.</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servidores.html" aria-current="page">Servidores</a></li>
+            <li><a href="formulario.html">Formulario</a></li>
+            <li><a href="../galeria/galeria.html">Galería</a></li>
+            <li><a href="../tablas/tabla.html">Tabla</a></li>
+            <li><span>Equipos — Próximamente</span></li>
+            <li><span>Máquinas virtuales — Próximamente</span></li>
+            <li><span>Servicios — Próximamente</span></li>
+            <li><span>Relaciones — Próximamente</span></li>
+        </ul>
+    </nav>
+
+    <main id="contenido-principal">
+        <p class="aviso-proyecto">
+            <strong>Datos de demostración:</strong> InfraManager es un proyecto educativo ficticio.
+            Sus datos son ejemplos y no representan una infraestructura real ni una configuración de producción.
+        </p>
+        <section>
+            <h2>Servidores registrados</h2>
+            <table>
+                <caption>Datos de los servidores registrados</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Identificador</th>
+                        <th scope="col">Nombre</th>
+                        <th scope="col">Dirección IP</th>
+                        <th scope="col">Sistema operativo</th>
+                        <th scope="col">Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>SRV-001</td>
+                        <td><a href="servidor-web-01.html">servidor-web-01</a></td>
+                        <td>192.168.1.10</td>
+                        <td>Ubuntu Server</td>
+                        <td>Activo</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>InfraManager</strong></p>
+        <p>Proyecto educativo ficticio desarrollado individualmente con fines formativos.</p>
+        <p><a href="index.html">Volver al inicio</a></p>
+    </footer>
+</body>
+</html>

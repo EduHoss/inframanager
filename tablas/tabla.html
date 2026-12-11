@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de servidores de ejemplo | InfraManager</title>
+    <meta name="description" content="Ejemplo didáctico de una tabla de datos complejos de servidores ficticios para InfraManager.">
+    <link rel="stylesheet" href="../web/css/estilos.css">
+</head>
+<body>
+    <a href="#contenido-principal">Saltar al contenido</a>
+    <header>
+        <p><a href="../web/index.html">InfraManager</a></p>
+        <h1>Tabla de datos complejos</h1>
+        <p>Ejemplo didáctico de servidores con encabezados agrupados.</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="../web/index.html">Inicio</a></li>
+            <li><a href="../web/servidores.html">Servidores</a></li>
+            <li><a href="../web/formulario.html">Formulario</a></li>
+            <li><a href="../galeria/galeria.html">Galería</a></li>
+            <li><a href="tabla.html" aria-current="page">Tabla</a></li>
+            <li><span>Equipos — Próximamente</span></li>
+            <li><span>Máquinas virtuales — Próximamente</span></li>
+            <li><span>Servicios — Próximamente</span></li>
+            <li><span>Relaciones — Próximamente</span></li>
+        </ul>
+    </nav>
+
+    <main id="contenido-principal">
+        <p class="aviso-proyecto">
+            <strong>Datos de demostración:</strong> InfraManager es un proyecto educativo ficticio.
+            Los registros de esta tabla son ejemplos y no representan una infraestructura real ni una configuración de producción.
+        </p>
+        <section>
+            <h2>Servidores ficticios de ejemplo</h2>
+            <p>Las direcciones IP de esta tabla pertenecen a rangos reservados para documentación.</p>
+            <table>
+                <caption>Servidores ficticios de ejemplo de InfraManager</caption>
+                <colgroup>
+                    <col span="2">
+                </colgroup>
+                <colgroup>
+                    <col span="2">
+                </colgroup>
+                <colgroup>
+                    <col>
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th id="grupo-identificacion" scope="colgroup" colspan="2">Identificación</th>
+                        <th id="grupo-caracteristicas" scope="colgroup" colspan="2">Características</th>
+                        <th id="grupo-estado" scope="colgroup">Estado</th>
+                    </tr>
+                    <tr>
+                        <th id="columna-identificador" scope="col">Identificador</th>
+                        <th id="columna-nombre" scope="col">Nombre</th>
+                        <th id="columna-ip" scope="col">Dirección IP</th>
+                        <th id="columna-sistema" scope="col">Sistema operativo</th>
+                        <th id="columna-estado" scope="col">Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th id="servidor-demo-01" scope="row" headers="grupo-identificacion columna-identificador">SRV-DEMO-01</th>
+                        <td headers="grupo-identificacion columna-nombre servidor-demo-01">servidor-demo-01</td>
+                        <td headers="grupo-caracteristicas columna-ip servidor-demo-01">192.0.2.10</td>
+                        <td headers="grupo-caracteristicas columna-sistema servidor-demo-01">Sistema operativo de ejemplo A</td>
+                        <td headers="grupo-estado columna-estado servidor-demo-01">Ejemplo: activo</td>
+                    </tr>
+                    <tr>
+                        <th id="servidor-demo-02" scope="row" headers="grupo-identificacion columna-identificador">SRV-DEMO-02</th>
+                        <td headers="grupo-identificacion columna-nombre servidor-demo-02">servidor-demo-02</td>
+                        <td headers="grupo-caracteristicas columna-ip servidor-demo-02">198.51.100.20</td>
+                        <td headers="grupo-caracteristicas columna-sistema servidor-demo-02">Sistema operativo de ejemplo B</td>
+                        <td headers="grupo-estado columna-estado servidor-demo-02">Ejemplo: mantenimiento</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>InfraManager</strong></p>
+        <p>Ejercicio educativo con datos ficticios.</p>
+        <p><a href="../web/index.html">Volver al inicio</a></p>
+    </footer>
+</body>
+</html>

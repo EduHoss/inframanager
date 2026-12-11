@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title description">
+    <title id="title">Servidor en un armario rack</title>
+    <desc id="description">Ilustración de tres unidades de servidor apiladas en un rack.</desc>
+    <rect x="74" y="12" width="172" height="196" rx="8" fill="#e8edf2" stroke="#334155" stroke-width="4"/>
+    <rect x="91" y="31" width="138" height="46" rx="4" fill="#334155"/>
+    <rect x="91" y="87" width="138" height="46" rx="4" fill="#334155"/>
+    <rect x="91" y="143" width="138" height="46" rx="4" fill="#334155"/>
+    <circle cx="108" cy="54" r="6" fill="#4ade80"/>
+    <circle cx="108" cy="110" r="6" fill="#4ade80"/>
+    <circle cx="108" cy="166" r="6" fill="#4ade80"/>
+    <path d="M127 48h82M127 60h64M127 104h82M127 116h64M127 160h82M127 172h64" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+</svg>
